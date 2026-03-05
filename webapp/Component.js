@@ -4,6 +4,7 @@ sap.ui.define(
         "use strict";
 
         return Component.extend("salesorder.Component", {
+            //metadata load
             metadata: {
                 manifest: "json"
             }
